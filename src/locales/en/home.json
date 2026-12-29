@@ -1,0 +1,161 @@
+{
+  "hero": {
+    "eyebrow": "3-day trial full menu sample",
+    "welcome": "Welcome back",
+    "welcomeName": "Welcome back, {{name}}",
+    "titleTop": "Fuel",
+    "titleBottom": "Your Workouts.",
+    "text": "Create a weekly meal plan that suits your tastes & body needs. Take complete control of your protein and calories intake!",
+    "button": "Discover the packages",
+    "note": "Pause or cancel anytime"
+  },
+  "valueProps": [
+    "95% macro accuracy",
+    "±85 calorie margin of error",
+    "Personalized protein target",
+    "Daily nutrition label with your name"
+  ],
+  "video": {
+    "title": "Start your journey of change with custom meals",
+    "text": "We care about every detail, from calories and protein to ingredient quality, so you can focus on what truly matters to you.",
+    "button": "View Menu"
+  },
+  "reviews": {
+    "title": "Choosing High Performers",
+    "items": [
+      {
+        "title": "Like clean home cooking",
+        "text": "After a week's trial... I'd like to thank you for the beautiful experience, the cleanliness of the food, and the delicious taste that feels like home cooking. This is a testament to the quality of the ingredients.",
+        "author": "عبد العزيز"
+      },
+      {
+        "title": "I guarantee my daily protein",
+        "text": "Honestly, a very beautiful experience, and the food is great. I didn't feel heavy... Beautiful taste, and the best part is I guarantee my protein 👍.",
+        "author": "عبد الله"
+      },
+      {
+        "title": "Excellent Experience ✨",
+        "text": "Good morning, hello there! Thank you so much, my experience with you was truly excellent ✨, especially the macro customization and accuracy which matters to me and to any athlete. Amazing! A-m-a-z-i-n-g 💥💥💥💥",
+        "author": "Hebah fitness"
+      }
+    ]
+  },
+  "steps": {
+    "title": "How it works",
+    "items": [
+      {
+        "title": "Calculate Your Macros",
+        "text": "We determine your exact calories and protein needs"
+      },
+      {
+        "title": "Choose Your Protein Plan",
+        "text": "120g, 140g, 160g, 185g, or 200g"
+      },
+      {
+        "title": "Fresh Meals Delivered Daily",
+        "text": "Measured with precision. Same delivery time. No hidden oils"
+      }
+    ]
+  },
+  "menu": {
+    "title": "The Menu",
+    "text": "Healthy, macro-focused meals crafted by chefs.",
+    "button": "View Menu",
+    "dishSummary": "{{kcal}} kcal · {{protein}}g protein"
+  },
+  "why": {
+    "title": "Why NEXTDAY Works",
+    "text": "Perfect macros. Perfect consistency. Zero guesswork.",
+    "items": [
+      {
+        "title": "Measured With High Accuracy",
+        "text": "Every meal is weighed with a strict ±5% margin of error."
+      },
+      {
+        "title": "Real Protein, Not Chicken Weight",
+        "text": "We measure edible protein, not raw chicken weight."
+      },
+      {
+        "title": "Higher Satiety, Better Results",
+        "text": "Optimized protein for fullness, muscle retention, and fat loss."
+      },
+      {
+        "title": "Built For Gym Performance",
+        "text": "High-carb composition ideal for training and recovery."
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Why NEXTDAY is Better",
+    "text": "Don't settle for inaccurate meal prep.",
+    "feature": "Feature",
+    "others": "Others",
+    "rows": [
+      "Precisely calculated calories",
+      "Protein measured accurately in grams",
+      "A meal plan tailored to your goals",
+      "Accurately calculated carbs",
+      "Accurately calculated fats"
+    ]
+  },
+  "facts": {
+    "title": "Food Facts",
+    "items": [
+      {
+        "text": "Most people underestimate calories by 500–700 kcal.",
+        "source": "NEJM (Lichtman et al., 1992) – Calorie Underreporting Study"
+      },
+      {
+        "text": "Protein is the biggest factor for satiety and muscle retention.",
+        "source": "BJSM (Morton et al., 2018) – Protein Meta-Analysis"
+      },
+      {
+        "text": "Accurate macros = faster progress and sustainable results.",
+        "source": "Cell Metabolism (Hall et al., 2019) – Diet Composition Study"
+      },
+      {
+        "text": "Consistency beats motivation — daily meals remove guesswork.",
+        "source": "EJSP (Lally et al., 2010) – Habit Formation Study"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "Are the meals suitable for fat loss or muscle gain?",
+        "answer": "Yes. Our meals are designed to support any goal. You choose your daily calories & exact protein grams, and we prepare every meal with precise measurements—whether your goal is fat loss or muscle building."
+      },
+      {
+        "question": "Do you offer high-protein meal options?",
+        "answer": "Absolutely. This is one of our strongest advantages. You can choose any protein amount you prefer, even very high amounts."
+      },
+      {
+        "question": "Are the meals suitable for fasting intermission?",
+        "answer": "Yes. Our meals are high in protein, which helps you stay full longer and makes sticking to your fasting window much easier."
+      },
+      {
+        "question": "Are the calories and protein consistent every day?",
+        "answer": "Yes. Both calories and protein are measured accurately and remain consistent daily. We weigh every ingredient before and after cooking to ensure precision."
+      },
+      {
+        "question": "How do I know the meal contains the exact amount of protein I requested?",
+        "answer": "Each meal comes with a personal sticker showing all details: protein, calories, carbs, and fats—so you can feel confident everything is measured accurately for you."
+      }
+    ]
+  },
+  "about": {
+    "title": "About Us",
+    "text": "More than just a restaurant, we're a meal prep service built for real results. Our smart system calculates your meals with absolute precision. Your calories, protein, and every detail are tailored directly to your order. No generic sizes, no fixed numbers. Just fresh meals designed specifically for your goals.",
+    "location": "Alarid, Riyadh KSA"
+  },
+  "closing": {
+    "title": "Ready to transform your nutrition?",
+    "text": "Get fully measured, gym-focused meals delivered to your door.",
+    "button": "Start My Plan"
+  },
+  "footer": {
+    "contact": "Contact us",
+    "rights": "© 2026 NEXTDAY. All rights reserved."
+  }
+}

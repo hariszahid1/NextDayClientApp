@@ -1,0 +1,19 @@
+{
+  "otherLanguage": "عربي",
+  "changeLanguage": "Change language to Arabic",
+  "login": "Log In",
+  "logout": "Logout",
+  "home": "Home",
+  "menu": "Menu",
+  "more": "More",
+  "plans": "Plans",
+  "language": "Language",
+  "whatsapp": "WhatsApp",
+  "instagram": "Instagram",
+  "grams": "{{value}}g",
+  "kcal": "{{value}} kcal",
+  "playVideo": "Play video",
+  "pauseVideo": "Pause video",
+  "soundOn": "Turn sound on",
+  "soundOff": "Turn sound off"
+}

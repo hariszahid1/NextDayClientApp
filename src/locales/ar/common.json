@@ -1,0 +1,19 @@
+{
+  "otherLanguage": "English",
+  "changeLanguage": "تغيير اللغة إلى الإنجليزية",
+  "login": "دخول",
+  "logout": "تسجيل الخروج",
+  "home": "الرئيسية",
+  "menu": "القائمة",
+  "more": "المزيد",
+  "plans": "الباقات",
+  "language": "اللغة",
+  "whatsapp": "واتساب",
+  "instagram": "إنستغرام",
+  "grams": "{{value}} جم",
+  "kcal": "{{value}} سعرة",
+  "playVideo": "تشغيل الفيديو",
+  "pauseVideo": "إيقاف الفيديو مؤقتاً",
+  "soundOn": "تشغيل الصوت",
+  "soundOff": "كتم الصوت"
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Check out our menu",
+  "text": "Here's a taste of what's included when you subscribe to NextDay",
+  "filters": {
+    "all": "All",
+    "chicken": "Chicken only"
+  },
+  "protein": "Protein",
+  "carbs": "Carbs",
+  "fat": "Fat",
+  "dishes": {
+    "menu1": {
+      "name": "Butter Chicken",
+      "ingredients": "Chicken breast, tomato purée, Greek yogurt (instead of cream), ginger, garlic, garam masala, turmeric."
+    },
+    "menu2": {
+      "name": "Spiced Scrambled Eggs",
+      "ingredients": "Egg whites & whole eggs, onions, tomatoes, green chilies, cilantro, whole wheat toast, spray of olive oil."
+    },
+    "menu3": {
+      "name": "Shrimp Wraps",
+      "ingredients": "Grilled shrimp, whole wheat tortilla, lettuce, bell peppers, lemon juice, light yogurt sauce."
+    },
+    "menu4": {
+      "name": "Chicken Pakora",
+      "ingredients": "Chicken breast pieces, chickpea flour (besan), cumin, chili powder, ginger, baked instead of fried."
+    },
+    "menu5": {
+      "name": "Chicken Biryani",
+      "ingredients": "Basmati rice, lean chicken, saffron, cardamom, cinnamon, onions, minimal olive oil, yogurt."
+    },
+    "menu6": {
+      "name": "Chickpea Garden Salad",
+      "ingredients": "Chickpeas, cucumber, tomato, pomegranate, parsley, lemon juice, dash of olive oil, salt."
+    },
+    "menu7": {
+      "name": "Meatballs with Rice",
+      "ingredients": "Lean ground beef or chicken, tomato sauce, garlic, parsley, basmati rice, onions, black pepper."
+    },
+    "menu8": {
+      "name": "Vibrant Quinoa Salad",
+      "ingredients": "Quinoa, red cabbage, cucumber, carrots, parsley, lemon-tahini dressing (light), black pepper."
+    },
+    "menu9": {
+      "name": "Toasted Chicken Wrap",
+      "ingredients": "Grilled chicken breast, thin wrap, lettuce, cucumber, light garlic yogurt dip."
+    },
+    "menu10": {
+      "name": "Lemon Herb Baked Fish",
+      "ingredients": "Fish fillet (Whitefish/Salmon), lemon slices, olives, green peppercorns, spinach, herbs."
+    }
+  }
+}

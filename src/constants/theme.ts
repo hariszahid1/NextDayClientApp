@@ -21,6 +21,13 @@ export const Colors = {
   darkBorder: '#2a2a30',
   error: '#991b1b',
   errorSurface: '#fee2e2',
+  // The grey shape shown while a photo or video loads, and the light that moves over it.
+  skeleton: '#e9e9ed',
+  skeletonLight: '#f7f7f9',
+  overlay: 'rgba(0, 0, 0, 0.5)', // behind white icons on a photo or video
+  star: '#fbbf24',
+  whatsapp: '#25d366',
+  instagram: '#cc2366',
 } as const;
 
 export type ThemeColor = keyof typeof Colors;
@@ -54,4 +61,8 @@ export const Motion = {
   /** Something already on the screen that opens, closes or slides. */
   move: { duration: 380, easing: Easing.bezier(0.32, 0.72, 0, 1) },
   stagger: 80, // ms between items that appear one after another
+  /** A loaded photo or video replacing its skeleton. */
+  fade: { duration: 300 },
+  /** One pass of the light over a skeleton (ms), the same speed as the website. */
+  shimmer: 1500,
 };
