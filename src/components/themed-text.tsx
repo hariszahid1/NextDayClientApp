@@ -15,8 +15,8 @@ export function ThemedText({ style, type = 'default', themeColor, ...rest }: The
 }
 
 const styles = StyleSheet.create({
-  hero: { fontSize: 38, lineHeight: 42, fontWeight: 900 },
-  title: { fontSize: 28, lineHeight: 34, fontWeight: 700 },
+  hero: { fontSize: 46, lineHeight: 52, fontWeight: 800, letterSpacing: -1.2 },
+  title: { fontSize: 30, lineHeight: 36, fontWeight: 700, letterSpacing: -0.6 },
   subtitle: { fontSize: 20, lineHeight: 26, fontWeight: 600 },
   default: { fontSize: 16, lineHeight: 22, fontWeight: 400 },
   defaultBold: { fontSize: 16, lineHeight: 22, fontWeight: 600 },

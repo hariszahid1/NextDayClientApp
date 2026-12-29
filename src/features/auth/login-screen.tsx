@@ -4,6 +4,7 @@ import { ScrollView, StyleSheet, TextInput, View } from 'react-native';
 
 import { Button } from '@/components/button';
 import { PressableScale } from '@/components/pressable-scale';
+import { Reveal } from '@/components/reveal';
 import { ThemedText } from '@/components/themed-text';
 import { Radius, Spacing } from '@/constants/theme';
 import { useTheme } from '@/hooks/use-theme';
@@ -98,8 +99,9 @@ export function LoginScreen() {
       keyboardShouldPersistTaps="handled"
       style={{ backgroundColor: theme.background }}
       contentContainerStyle={styles.content}>
+      {/* The key makes each step appear with its own movement. */}
       {step === 'phone' ? (
-        <>
+        <Reveal key="phone" style={styles.step}>
           <ThemedText type="title">Welcome to NextDay</ThemedText>
           <ThemedText themeColor="textSecondary">
             Enter your phone number and we&apos;ll send you a code on WhatsApp.
@@ -130,9 +132,9 @@ export function LoginScreen() {
             loading={busy}
             disabled={phone.length < PHONE_DIGITS}
           />
-        </>
+        </Reveal>
       ) : (
-        <>
+        <Reveal key="code" style={styles.step}>
           <ThemedText type="title">Enter your code</ThemedText>
           <ThemedText themeColor="textSecondary">
             We sent a {CODE_DIGITS}-digit code to {fullPhone} on WhatsApp.
@@ -167,7 +169,7 @@ export function LoginScreen() {
               <TextLink title="Resend code" onPress={() => sendCode(true)} disabled={busy} />
             )}
           </View>
-        </>
+        </Reveal>
       )}
     </ScrollView>
   );
@@ -195,7 +197,8 @@ function TextLink({ title, onPress, disabled }: { title: string; onPress: () => 
 }
 
 const styles = StyleSheet.create({
-  content: { padding: Spacing.four, gap: Spacing.three },
+  content: { padding: Spacing.four },
+  step: { gap: Spacing.three },
   field: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -204,7 +207,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderRadius: Radius.md,
   },
-  input: { flex: 1, minHeight: 52, fontSize: 18 },
+  input: { flex: 1, minHeight: 56, fontSize: 18 },
   code: { textAlign: 'center', letterSpacing: 8, fontWeight: 600 },
   error: { padding: Spacing.three, borderRadius: Radius.sm },
   links: { flexDirection: 'row', justifyContent: 'space-between', paddingTop: Spacing.two },

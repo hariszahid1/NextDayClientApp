@@ -1,3 +1,5 @@
+import { Easing } from 'react-native-reanimated';
+
 /**
  * Design tokens: the only place colours, spacing, radius and motion are defined.
  * Screens never hard-code these values, so a brand or dark-mode change is one edit here.
@@ -12,6 +14,11 @@ export const Colors = {
   background: '#ffffff',
   surface: '#f4f4f6',
   border: '#e6e6ea',
+  // The black panels.
+  dark: '#111114',
+  onDark: '#ffffff',
+  onDarkSecondary: '#a1a1aa',
+  darkBorder: '#2a2a30',
   error: '#991b1b',
   errorSurface: '#fee2e2',
 } as const;
@@ -31,13 +38,20 @@ export const Spacing = {
 export const Radius = {
   sm: 10,
   md: 16,
-  lg: 24,
+  lg: 28,
   pill: 999,
 } as const;
 
-/** Spring settings for Reanimated: use these so every animation in the app feels the same. */
+/**
+ * All movement in the app: quick start, long soft landing, no bounce.
+ * Phones with "Reduce Motion" turned on skip these animations by themselves (Reanimated does it).
+ */
 export const Motion = {
-  press: { damping: 18, stiffness: 320 },
-  enter: { damping: 18, stiffness: 160 },
-  stagger: 60, // ms between items that enter one after another
-} as const;
+  /** A finger pressing a button or card. */
+  press: { damping: 32, stiffness: 400 },
+  /** Something appearing on the screen. */
+  reveal: { duration: 800, easing: Easing.bezier(0.16, 1, 0.3, 1) },
+  /** Something already on the screen that opens, closes or slides. */
+  move: { duration: 380, easing: Easing.bezier(0.32, 0.72, 0, 1) },
+  stagger: 80, // ms between items that appear one after another
+};

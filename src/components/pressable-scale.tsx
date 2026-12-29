@@ -13,7 +13,7 @@ type Props = Omit<PressableProps, 'style'> & {
 };
 
 /**
- * The app's standard tappable: shrinks slightly on touch with a spring and gives a haptic tick.
+ * The app's standard tappable: shrinks slightly on touch, settles back softly and gives a haptic tick.
  * The scale animation runs on the UI thread, so it stays smooth even when JS is busy.
  */
 export function PressableScale({ style, haptic = true, onPressIn, onPressOut, onPress, ...rest }: Props) {
@@ -24,7 +24,7 @@ export function PressableScale({ style, haptic = true, onPressIn, onPressOut, on
     <AnimatedPressable
       {...rest}
       onPressIn={(e) => {
-        scale.set(withSpring(0.96, Motion.press));
+        scale.set(withSpring(0.97, Motion.press));
         onPressIn?.(e);
       }}
       onPressOut={(e) => {

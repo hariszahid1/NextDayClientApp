@@ -23,11 +23,17 @@ export default function RootLayout() {
     <GestureHandlerRootView style={styles.root}>
       <SessionProvider>
         <ThemeProvider value={navigationTheme}>
-          {/* Native iOS/Android navigation: real headers and swipe-back */}
-          <Stack screenOptions={{ headerTintColor: Colors.text, headerShadowVisible: false, headerBackButtonDisplayMode: 'minimal' }}>
+          {/* Native iOS/Android navigation: real headers and swipe-back. Android gets the iPhone slide too. */}
+          <Stack
+            screenOptions={{
+              headerTintColor: Colors.text,
+              headerShadowVisible: false,
+              headerBackButtonDisplayMode: 'minimal',
+              animation: 'ios_from_right',
+            }}>
             <Stack.Screen name="index" options={{ title: 'NextDay' }} />
             <Stack.Screen name="menu" options={{ title: 'Menu' }} />
-            <Stack.Screen name="login" options={{ title: 'Login', presentation: 'modal' }} />
+            <Stack.Screen name="login" options={{ title: 'Login', presentation: 'modal', animation: 'slide_from_bottom' }} />
           </Stack>
           <StatusBar style="dark" />
         </ThemeProvider>
