@@ -1,18 +1,41 @@
-import { DarkTheme, DefaultTheme, ThemeProvider } from 'expo-router';
-import * as SplashScreen from 'expo-splash-screen';
-import { useColorScheme } from 'react-native';
+import { DefaultTheme, Stack, ThemeProvider } from 'expo-router';
+import { StatusBar } from 'expo-status-bar';
+import { StyleSheet } from 'react-native';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
-import { AnimatedSplashOverlay } from '@/components/animated-icon';
-import AppTabs from '@/components/app-tabs';
+import { Colors } from '@/constants/theme';
+import { SessionProvider } from '@/features/auth/use-session';
 
-SplashScreen.preventAutoHideAsync();
+const navigationTheme = {
+  ...DefaultTheme,
+  colors: {
+    ...DefaultTheme.colors,
+    primary: Colors.brand,
+    background: Colors.background,
+    card: Colors.background,
+    text: Colors.text,
+    border: Colors.border,
+  },
+};
 
-export default function TabLayout() {
-  const colorScheme = useColorScheme();
+export default function RootLayout() {
   return (
-    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <AnimatedSplashOverlay />
-      <AppTabs />
-    </ThemeProvider>
+    <GestureHandlerRootView style={styles.root}>
+      <SessionProvider>
+        <ThemeProvider value={navigationTheme}>
+          {/* Native iOS/Android navigation: real headers and swipe-back */}
+          <Stack screenOptions={{ headerTintColor: Colors.text, headerShadowVisible: false, headerBackButtonDisplayMode: 'minimal' }}>
+            <Stack.Screen name="index" options={{ title: 'NextDay' }} />
+            <Stack.Screen name="menu" options={{ title: 'Menu' }} />
+            <Stack.Screen name="login" options={{ title: 'Login', presentation: 'modal' }} />
+          </Stack>
+          <StatusBar style="dark" />
+        </ThemeProvider>
+      </SessionProvider>
+    </GestureHandlerRootView>
   );
 }
+
+const styles = StyleSheet.create({
+  root: { flex: 1 },
+});
